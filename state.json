@@ -4,6 +4,7 @@
     "zips": {},
     "page_lines": [
       "$75.40/mo.",
+      ". Expanded access to such features is available in selected markets with certain iCloud+ plans. Learn more at support.apple.com/127901",
       "5.4-inch Super Retina XDR outer display",
       "6.1\u2033",
       "6.3\u201d",
@@ -37,8 +38,8 @@
     ]
   },
   "part": "MK1L4LL/A",
-  "last_change_check": "2026-12-14T04:19:53+00:00",
-  "last_run": "2026-12-14T04:19:53+00:00",
+  "last_change_check": "2026-12-14T22:14:40+00:00",
+  "last_run": "2026-12-14T22:14:40+00:00",
   "last_errors": [
     "ZIP 02130: Apple returned HTTP 541",
     "ZIP 02115: Apple returned HTTP 541"
